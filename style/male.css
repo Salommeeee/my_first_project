@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    font-family: sans-serif;
+    background: linear-gradient(rgba(134, 214, 225, 0.579),white);
+    min-height: 100vh;
+}
+
+
+main{
+    padding: 60px;
+}
+
+
+.villa_mosavali{
+    max-width: 400px;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 1px solid rgb(194, 194, 194);
+}
+
+
+.villa_texts{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 23px;
+}
+
+.villa_img{
+    width: 400px;
+}
+
+
+.villa{
+    color: rgb(29, 143, 214);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.mosavali{
+    color: rgba(128, 128, 128, 0.812);
+    font-size: 15px;
+}
+
+
+
+.villa_price{
+    display: flex;
+    justify-content: space-between;
+}
+
+.villa_discount{
+    color: rgb(128, 128, 128);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.gel80{
+    color: rgb(29, 143, 214);
+}
+
+.villa_sale{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 19px;
+}
+
+.gel230{
+    color: rgb(29, 143, 214);
+    text-decoration: line-through;
+}
+
+
+@media(max-width:550px){
+    main{
+        padding: 5px;
+    }
+}

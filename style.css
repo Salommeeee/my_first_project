@@ -1,0 +1,234 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: sans-serif;
+    width: 100%;
+}
+
+main{
+    width: 100%;
+}
+
+.shopping_section{
+    height: 400px;
+    filter: brightness(0.);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: relative;
+    width: 100%;
+}
+
+.shopping{
+    color: rgb(238, 141, 190);
+    font-weight: bold;
+    font-size: 30px;
+    position: relative;
+    text-align: center;
+}
+
+
+.main-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,300px);
+    justify-content: center;
+    gap: 40px;
+}
+
+.shopping_section img{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    left: 0;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5);
+}
+
+.yellow_text{
+    color: yellow;
+}
+
+
+
+
+
+
+
+
+h1{
+    display: flex;
+    align-items: center;
+    color: rgb(29, 143, 214);
+    font-size: 30px;
+    padding-left: 200px;
+    padding-top: 50px ;
+    font-weight: lighter;
+    padding-bottom: 30px;
+}
+
+
+.litz_resort{
+    width: 300px;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 1px solid rgb(194, 194, 194);
+    height: 500px;
+}
+
+.resort_img{
+    width: 300px;
+    
+}
+
+
+.litz{
+    color: rgb(29, 143, 214);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+.resort{
+    color: rgba(128, 128, 128, 0.812);
+    font-size: 15px;
+}
+
+
+
+
+.resort_texts{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 23px;
+}
+
+
+.resort_price{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.resort_discount{
+    color: rgb(128, 128, 128);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.gel76{
+    color: rgb(29, 143, 214);
+}
+
+
+.resort_sale{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 19px;
+}
+
+.gel365{
+    color: rgb(29, 143, 214);
+    text-decoration: line-through;
+}
+
+
+
+
+.litz_time{
+    color: rgb(29, 143, 214);
+}
+
+
+
+
+h2{
+    display: flex;
+    align-items: center;
+    color: rgb(29, 143, 214);
+    font-size: 30px;
+    padding-left: 200px;
+    padding-top: 50px ;
+    font-weight: lighter;
+    padding-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+.popular{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow: hidden;
+    gap: 15px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.popular img{
+    max-width: 650px;
+}
+
+.popular-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    overflow: hidden;
+    width: 620px;
+}
+
+
+.popular-grid img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+
+
+
+
+h3{
+    display: flex;
+    align-items: center;
+    color: rgb(29, 143, 214);
+    font-size: 30px;
+    padding-left: 250px;
+    font-weight: lighter;
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+
+
+.partners{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.partners img{
+    border-radius: 50%;
+    width: 150px;
+}
+
+
+
+
+@media(max-width: 700px){
+    .popular img{
+        width: 100%;
+    }
+}

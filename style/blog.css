@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    font-family: sans-serif;
+    background: linear-gradient(rgba(134, 214, 225, 0.579),white);
+    min-height: 100vh;
+    width: 100%;
+}
+
+.main-container1{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,350px);
+    width: 100%;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 50px;
+    
+}
+
+
+
+main{
+    padding: 20px;
+}
+
+
+
+
+
+
+.telavi_holiday_inn{
+    width: 100%;
+    border: 1px solid rgba(128, 128, 128, 0.713);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+
+.holiday_inn_img{
+    width: 100%;
+}
+
+.holiday_inn_texts{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+}
+
+.holiday{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+.holiday_inn{
+    font-size: 15px;
+}
+
+.holiday_inn_see_more{
+    color: rgb(29, 143, 214);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.holiday_inn_date_seen{
+    display: flex;
+    justify-content: space-between;
+    color: rgba(128, 128, 128, 0.633);
+}
+
+.holiday_seen_by{
+    display: flex;
+    gap: 10px;
+    color: rgb(29, 143, 214);
+}
+
+
+
+
+
+
+

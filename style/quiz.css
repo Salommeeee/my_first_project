@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    font-family: sans-serif;
+    background: linear-gradient(rgba(134, 214, 225, 0.579),white);
+    min-height: 100vh;
+}
+
+.main-container2{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,350px);
+    justify-content: center;
+    gap: 10px;
+    padding: 50px;
+}
+
+.home_alone{
+    border: 1px solid gainsboro;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+
+
+.home_alone_img{
+    width: 100%;
+}
+
+
+.home_alone_texts{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+.home{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.alone{
+    color: rgba(128, 128, 128, 0.764);
+    font-size: 14px;
+}
+
+.home_alone_seen_by{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    color: rgb(29, 143, 214);
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,67 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    gap: 50px;
+    background: linear-gradient(to left,rgba(122, 247, 247, 0.666),white);
+}
+
+.main-auth{
+    display: flex;
+    gap: 100px;
+    width: 100%;
+    justify-content: center;
+    padding: 30px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form input{
+    padding: 15px 20px;
+    border: 2px solid rgb(211, 209, 209);
+    outline: none;
+    font-size: 17px;
+    border-radius: 5px;
+    color: rgba(33, 118, 171, 0.795);
+}
+
+.login, .registration{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+h2{
+    font-size: 30px;
+    color: rgb(33, 118, 171);
+}
+
+.checkbox{
+    display: flex;
+    gap: 5px;
+}
+
+.submit-btn{
+    background-color: rgb(46, 153, 219);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+
+.submit-btn:hover{
+    background-color: rgb(25, 77, 110);
+}
+
+@media (max-width:950px) {
+    .main-auth{
+        flex-direction: column;
+        max-width: 500px;
+    }
+}
